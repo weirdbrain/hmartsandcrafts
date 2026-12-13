@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # hmartsandcrafts website
 
 A static, bilingual (English/Telugu) website for the three online fabric-art classes. It uses plain HTML, CSS and JavaScript; no build step or package install is required.
@@ -46,3 +47,7 @@ Official guides: [GitHub Pages custom domains](https://docs.github.com/en/pages/
 - Send each student the Drive link and grant access to the Google account they used to enrol.
 - The class fees exclude materials. Provide each student with the materials list after enrolment.
 - The supplied logo is used in the header and footer (`assets/hm-arts-crafts-logo.jpg`).
+=======
+# hmartsandcrafts
+HMArtsandCrafts Website
+>>>>>>> 8d7ef5058a715ed9eff66c5dce3150a8ae696720
