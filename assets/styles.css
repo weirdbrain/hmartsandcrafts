@@ -1377,3 +1377,241 @@ main {
     padding: 42px 25px;
   }
 }
+
+.more-artist-section {
+  padding: 54px clamp(22px, 8vw, 120px) 68px;
+  background: #fff9fb;
+}
+
+.more-artist-heading {
+  margin-bottom: 18px;
+  color: var(--ink);
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.more-artist-card {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.75fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  padding: clamp(20px, 4vw, 42px);
+  border: 1px solid transparent;
+  border-image: var(--gold-foil) 1;
+  background: #fffefe;
+}
+
+.more-artist-card > img {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  border: 1px solid #eee5d0;
+  object-fit: contain;
+}
+
+.more-artist-card h3,
+.lohaa-details h2,
+.lohaa-form h2,
+.lohaa-contact h2 {
+  margin-bottom: 15px;
+  font-size: clamp(27px, 3.2vw, 38px);
+}
+
+.more-artist-card h3 {
+  font-weight: 600;
+}
+
+.more-artist-card p {
+  max-width: 620px;
+  margin-bottom: 23px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.lohaa-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 22px 58px;
+  border-bottom: 1px solid var(--gold);
+  background: #fff5f8;
+  text-align: center;
+}
+
+.lohaa-hero .back-link {
+  align-self: flex-start;
+  width: min(100%, 1120px);
+  margin: 0 auto 30px;
+  text-align: left;
+}
+
+.lohaa-logo {
+  width: min(100%, 520px);
+  height: auto;
+  margin-bottom: 18px;
+  border: 1px solid #eee5d0;
+  background: white;
+}
+
+.lohaa-hero h1 {
+  margin-bottom: 5px;
+  font-size: clamp(36px, 5vw, 54px);
+}
+
+.lohaa-tagline {
+  margin-bottom: 14px;
+  color: #947333;
+  font-family: var(--serif);
+  font-size: 16px;
+}
+
+.lohaa-intro {
+  max-width: 690px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.lohaa-details {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(340px, 1.15fr);
+  gap: clamp(30px, 6vw, 82px);
+  align-items: start;
+  padding: 72px clamp(22px, 8vw, 120px);
+}
+
+.lohaa-copy {
+  padding-top: 20px;
+}
+
+.lohaa-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.lohaa-copy .lohaa-note {
+  margin-top: 22px;
+  padding: 15px 18px;
+  border-left: 2px solid var(--gold);
+  background: #fff1f5;
+}
+
+.lohaa-form {
+  display: grid;
+  gap: 10px;
+  padding: clamp(21px, 4vw, 36px);
+  border: 1px solid transparent;
+  border-image: var(--gold-foil) 1;
+  background: #fffefe;
+}
+
+.lohaa-form .eyebrow,
+.lohaa-form h2 {
+  margin-bottom: 5px;
+}
+
+.lohaa-form label {
+  margin-top: 7px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lohaa-form input,
+.lohaa-form select,
+.lohaa-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 12px;
+  border: 1px solid #d9c99e;
+  border-radius: 2px;
+  background: #fffdfd;
+  color: var(--ink);
+  font: 13px var(--sans);
+}
+
+.lohaa-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.lohaa-form input:focus,
+.lohaa-form select:focus,
+.lohaa-form textarea:focus {
+  outline: 2px solid #dca2b5;
+  outline-offset: 2px;
+}
+
+.lohaa-form button {
+  justify-self: start;
+  margin-top: 11px;
+  cursor: pointer;
+}
+
+.form-help,
+.form-status {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.form-status {
+  color: #5a714a;
+  font-weight: 600;
+}
+
+.email-draft-link {
+  width: fit-content;
+  color: #8d5f1d;
+  font-size: 13px;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.lohaa-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 26px;
+  padding: 35px clamp(22px, 8vw, 120px);
+  border-block: 1px solid var(--gold);
+  background: #fff1f5;
+}
+
+.lohaa-contact h2 {
+  width: 100%;
+  margin-bottom: 0;
+  font-size: 25px;
+}
+
+.lohaa-contact > a:not(.button) {
+  color: var(--ink);
+  font-size: 12px;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .more-artist-card,
+  .lohaa-details {
+    grid-template-columns: 1fr;
+  }
+
+  .more-artist-card > img {
+    max-width: 360px;
+  }
+
+  .lohaa-details {
+    padding: 48px 22px;
+  }
+
+  .lohaa-copy {
+    padding-top: 0;
+  }
+
+  .lohaa-form button {
+    width: 100%;
+  }
+}

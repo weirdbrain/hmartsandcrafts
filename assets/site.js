@@ -34,3 +34,30 @@ navigation.querySelectorAll("a").forEach((link) => {
 document.querySelectorAll("#current-year").forEach((element) => {
   element.textContent = String(new Date().getFullYear());
 });
+
+const lohaaForm = document.querySelector("#lohaa-enquiry-form");
+
+if (lohaaForm) {
+  const formStatus = document.querySelector("#form-status");
+  const emailDraft = document.querySelector("#email-draft");
+
+  lohaaForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const formData = new FormData(lohaaForm);
+    const name = formData.get("name");
+    const body = [
+      `Name: ${name}`,
+      `Email: ${formData.get("email")}`,
+      `Phone or WhatsApp: ${formData.get("phone")}`,
+      `Garment: ${formData.get("garment")}`,
+      `Painting style: ${formData.get("style")}`,
+      `Design details: ${formData.get("details")}`,
+      `Needed by: ${formData.get("neededBy") || "Not specified"}`,
+    ].join("\n");
+    const subject = `Lohaa Creations custom painting enquiry - ${name}`;
+    emailDraft.href = `mailto:admin@hmartsandcrafts.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    formStatus.hidden = false;
+    emailDraft.hidden = false;
+  });
+}

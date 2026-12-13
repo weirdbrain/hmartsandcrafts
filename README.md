@@ -12,6 +12,10 @@ python3 -m http.server 4173
 
 The live site is published with GitHub Pages from `main` at the repository root.
 
+## Lohaa Creations
+
+The `lohaa-creations.html` page presents custom fabric painting and includes an enquiry form. Because this site is static, the form prepares a message in the visitor's email app; the visitor must review and send it. Reference images can be attached to the email draft before sending.
+
 ## Custom domain
 
 The repository's `CNAME` file is configured for `www.hmartsandcrafts.com`. Configure DNS with:
